@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Y2">
+      <UniqueIdentifier>{cbdb7da1-a4a5-4953-b6e9-cf8b64e8f12b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y2\Y2课程附赠练习">
+      <UniqueIdentifier>{e19d2d69-300d-4109-9297-20318f17ce82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y2\Y2结课测试2">
+      <UniqueIdentifier>{ffeed17d-f120-47b5-aaff-34aec8310f19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y2\Y2结课测试1">
+      <UniqueIdentifier>{bb38f187-baa7-40c1-8eb0-3ce1fa5f1594}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y2\Y2阶段测试">
+      <UniqueIdentifier>{d56c5b13-3f5d-4dbe-8b8f-1c2d2c4b3b27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y2\Y2">
+      <UniqueIdentifier>{dea9fff5-1b8d-459a-8fef-5d0db0586f6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="周赛">
+      <UniqueIdentifier>{823eb1f3-1823-4445-892e-405711307b30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="周赛\Round 80">
+      <UniqueIdentifier>{29786f98-9294-4062-bcd7-ec6ed4b6768c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="周赛\Round 75">
+      <UniqueIdentifier>{34b8f117-fef1-4010-a54c-d4639a6fe489}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="周赛\Round 74">
+      <UniqueIdentifier>{1e861515-259d-4a50-9de4-92d8ea64e484}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="周赛\Round 72">
+      <UniqueIdentifier>{3b3dda16-4186-4af5-bf71-3dcc2dbe4fa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="题库">
+      <UniqueIdentifier>{71d98a4a-d1e7-446b-b502-b2ce2e02b047}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y3">
+      <UniqueIdentifier>{0c2413a1-97d0-434d-aade-4681a25daf5a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

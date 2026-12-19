@@ -1,0 +1,245 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/代码源/" />
+  <Folder Name="/代码源/Y2/" />
+  <Folder Name="/代码源/Y2/Y2/">
+    <Project Path="a到b的质数/a到b的质数.vcxproj" Id="767dd85a-5b91-494c-9bde-4724e76dc554" />
+    <Project Path="ISBN 号码/ISBN 号码.vcxproj" Id="12a7225a-e92f-436d-a30a-8ad14de6513a" />
+    <Project Path="n个学生的成绩/n个学生的成绩.vcxproj" Id="7b15a23e-f27b-4094-8010-a9322a76a1a2" />
+    <Project Path="买礼物/买礼物.vcxproj" Id="4b58e537-6e3c-4abe-8090-d4f1b72026dd" />
+    <Project Path="买礼物2/买礼物2.vcxproj" Id="9ff792d4-8261-472f-9b7c-b8c26ec5d585" />
+    <Project Path="买铅笔/买铅笔.vcxproj" Id="d960b4e9-07dd-4793-a260-0c120f8f7c55" />
+    <Project Path="二分查找2/二分查找2.vcxproj" Id="c28a6689-5694-47d0-838c-e0c841416d5d" />
+    <Project Path="二分查找3/二分查找3.vcxproj" Id="6b46941a-07d6-4ea5-b6fa-98fc607e7f62" />
+    <Project Path="二分答案/二分答案.vcxproj" Id="1dee3346-3d5b-4f2c-8364-d9705c3ff09d" />
+    <Project Path="二分练习/二分练习.vcxproj" Id="5ea23b91-511d-482d-a1bc-c459a125c2c8" />
+    <Project Path="二进制转十进制/二进制转十进制.vcxproj" Id="e8d0dfe8-6460-4291-97d2-d31217e8496a" />
+    <Project Path="从大到小排序/从大到小排序.vcxproj" Id="e7df8c63-3e64-48ef-a97f-789c1b051d9f" />
+    <Project Path="八进制转十进制/八进制转十进制.vcxproj" Id="b9c40d9d-945f-4ac6-a148-6261bfb50d81" />
+    <Project Path="出栈序列判断/出栈序列判断.vcxproj" Id="32ae7d36-d993-431e-92e2-71e9bda819ee" />
+    <Project Path="前缀和/前缀和.vcxproj" Id="7b759c79-baeb-4f07-93ee-0500c25c47c3" />
+    <Project Path="区间询问/区间询问.vcxproj" Id="301399af-a4f0-4035-8a75-3fe0962d669c" />
+    <Project Path="十二时辰/十二时辰.vcxproj" Id="2c65e4b8-82fb-4b87-9e3b-d134ca3a9f7e" />
+    <Project Path="十六进制转十进制/十六进制转十进制.vcxproj" Id="1523c7b0-3c7d-479a-b668-2aa14dbcbf49" />
+    <Project Path="十进制转二进制/十进制转二进制.vcxproj" Id="ddac539d-4592-4863-b662-e83dbda2c338" />
+    <Project Path="十进制转十六进制/十进制转十六进制.vcxproj" Id="7d2f3931-10fc-4b60-bc7a-549cc9c8ce3a" />
+    <Project Path="四舍五入/四舍五入.vcxproj" Id="a682ccd4-9dc4-4ac4-9642-f5fdf8b236a5" />
+    <Project Path="字符与数字的转换/字符与数字的转换.vcxproj" Id="e5b30e03-3e19-476c-b86c-8cb807506120" />
+    <Project Path="字符串处理2/字符串处理2.vcxproj" Id="4a240658-1ed8-49d3-b1ac-39d074ab7d24" />
+    <Project Path="导弹拦截/导弹拦截.vcxproj" Id="62cc42ce-ac3a-454b-8680-10f3f3f66b6a" />
+    <Project Path="小学生排序/小学生排序.vcxproj" Id="03a750c9-cf7b-4984-b6e3-3cf20156b9dc" />
+    <Project Path="差分练习/差分练习.vcxproj" Id="d6cbaaf7-9d34-4fd3-9804-eb912cd80098" />
+    <Project Path="幂和/幂和.vcxproj" Id="f5b417ad-4dba-485f-8a75-03e05a42d47e" />
+    <Project Path="循环队列练习/循环队列练习.vcxproj" Id="9a9179df-d7b2-4b10-b8ce-9ebad69f1b24" />
+    <Project Path="排序5/排序5.vcxproj" Id="d169b59c-187f-4981-8a25-d22b5a7f18f2" />
+    <Project Path="排队买票/排队买票.vcxproj" Id="58a3c28a-3e24-41dc-aea6-fac6ca0e24a8" />
+    <Project Path="接水问题/接水问题.vcxproj" Id="f9f257f4-688c-4694-a220-59f463b2dcbd" />
+    <Project Path="数字查找/数字查找.vcxproj" Id="88c2cf98-9c62-4927-bf7c-5c2739c4a8cd" />
+    <Project Path="数字统计/数字统计.vcxproj" Id="dca9b002-5821-492e-9497-f71588360055" />
+    <Project Path="星期几升级版/星期几升级版.vcxproj" Id="fdf4ca61-a1f4-4b3e-96b1-4ab6bc9ad3cb" />
+    <Project Path="最大子段和3/最大子段和3.vcxproj" Id="2ffb2110-cd4b-49f5-aaca-0c12f52ad74b" />
+    <Project Path="最大子段和4/最大子段和4.vcxproj" Id="5ac9a88e-2e62-45cb-bbe6-87fdeda73727" />
+    <Project Path="栈/栈.vcxproj" Id="a7f46047-d9d4-4494-b3ae-e93088409b89" />
+    <Project Path="栈2/栈2.vcxproj" Id="fb369cbf-bd2f-4077-bd8b-6d35942db54d" />
+    <Project Path="栈练习2/栈练习2.vcxproj" Id="959c6aab-9f8b-4c79-8320-42fb77374384" />
+    <Project Path="栈练习3/栈练习3.vcxproj" Id="38ea89e9-b19c-4de8-ad79-88a6e174430e" />
+    <Project Path="栈练习4/栈练习4.vcxproj" Id="f0189195-8f02-4634-88db-5473aafb134d" />
+    <Project Path="校门外的树/校门外的树.vcxproj" Id="f98f7007-a6ae-4934-be77-491cc2c3f9cb" />
+    <Project Path="核酸队列/核酸队列.vcxproj" Id="020d4418-ee20-4b9c-9a7b-5c3c39b1ba59" />
+    <Project Path="求和/求和.vcxproj" Id="fd0f4574-9541-4d9f-bb1a-be346c437648" />
+    <Project Path="点名/点名.vcxproj" Id="9bade895-8be3-4e23-bbc1-79025d494e67" />
+    <Project Path="珠心算测验/珠心算测验.vcxproj" Id="5af50b9b-8b57-4e71-afcf-c297e7e1e767" />
+    <Project Path="约瑟夫问题/约瑟夫问题.vcxproj" Id="69fc2a32-833c-409c-b9a8-21f1c475c516" />
+    <Project Path="纪念品分组/纪念品分组.vcxproj" Id="ea36b21a-4158-439c-83b3-3194380d12c7" />
+    <Project Path="计数排序/计数排序.vcxproj" Id="737c5102-fd1a-49d2-a1fc-2b6e4f2fb5f0" />
+    <Project Path="链表中间的元素/链表中间的元素.vcxproj" Id="c466a58b-c78e-4cbf-af44-f9d1fba92332" />
+    <Project Path="队列/队列.vcxproj" Id="4191e3a6-5e1e-4b69-abbf-5968b5474b9c" />
+    <Project Path="队列练习/队列练习.vcxproj" Id="d167571e-1e55-4048-9e84-118726e6dd12" />
+    <Project Path="队列练习2/队列练习2.vcxproj" Id="d49d07aa-9323-49de-9bb1-b8cc1bb25b99" />
+    <Project Path="队列练习3/队列练习3.vcxproj" Id="aaa7dea6-a0c0-4db1-82ba-d34a2405be12" />
+    <Project Path="队列练习4/队列练习4.vcxproj" Id="affbf186-d276-4732-a6f8-f92fe9bc1c05" />
+    <Project Path="陶陶摘苹果/陶陶摘苹果.vcxproj" Id="e77ef65a-2a7e-4992-ba3c-3f2492246519" />
+    <Project Path="高精度乘法1/高精度乘法1.vcxproj" Id="24963f55-352d-4bfb-8f84-253dc838ab9b" />
+    <Project Path="高精度乘法2/高精度乘法2.vcxproj" Id="196fbba2-8b06-4e40-827e-ce6567b32c86" />
+    <Project Path="高精度减法1/高精度减法1.vcxproj" Id="00c3555c-3a31-495c-aebd-bcb2dbbc7a77" />
+    <Project Path="高精度减法2/高精度减法2.vcxproj" Id="3834a9c9-2547-499d-becf-d0e5305b260c" />
+    <Project Path="高精度加法1/高精度加法1.vcxproj" Id="da4421a3-bb18-447d-bbfd-fdbfd23ae9eb" />
+    <Project Path="高精度加法2/高精度加法2.vcxproj" Id="8d8168a8-89fb-4e96-ad9e-a30083980c3a" />
+    <Project Path="高精度除法/高精度除法.vcxproj" Id="0f89e22d-39d8-42aa-9652-8fc1e81a2f20" />
+    <Project Path="魔方/魔方.vcxproj" Id="ab58e4ea-bef7-461e-ab38-69244833cc4e" />
+  </Folder>
+  <Folder Name="/代码源/Y2/Y2结课测试1/">
+    <Project Path="哪个数字大/哪个数字大.vcxproj" Id="148c2ddc-0744-4c36-908d-942deffcf38a" />
+    <Project Path="团队速度/团队速度.vcxproj" Id="f99c25e0-358a-4c34-b7be-48eca76bc4e0" />
+    <Project Path="大于和小于/大于和小于.vcxproj" Id="39620855-484c-41ab-bc71-766133d4adc9" />
+    <Project Path="奇数和偶数/奇数和偶数.vcxproj" Id="e0fa5607-6354-4718-a48b-b1c513fe4eee" />
+    <Project Path="奇数字符/奇数字符.vcxproj" Id="f00f6f78-0687-4e28-96ea-21fbb9bd4b90" />
+    <Project Path="小z老师的拼数游戏2/小z老师的拼数游戏2.vcxproj" Id="bae98000-4671-4e83-8204-5e4b791f57e5" />
+    <Project Path="异或最大/异或最大.vcxproj" Id="d55f50c1-6d6c-4718-911d-1ddc1410c15c" />
+    <Project Path="栈！/栈！.vcxproj" Id="7a3f41a7-7dad-4b33-8b28-a18318e0a185" />
+    <Project Path="立志/立志.vcxproj" Id="1a95153d-118e-458b-998f-5f2e1af75a67" />
+    <Project Path="蜗蜗牌/蜗蜗牌.vcxproj" Id="83719270-6414-460f-b8be-387491d8eebf" />
+    <Project Path="蜗蜗的展示柜/蜗蜗的展示柜.vcxproj" Id="b246cb7c-346d-4211-9325-d331147cca32" />
+    <Project Path="队列！/队列！.vcxproj" Id="6021bc67-d4b4-4b8b-88ae-e40e9c328a7f" />
+  </Folder>
+  <Folder Name="/代码源/Y2/Y2结课测试2/">
+    <Project Path="X + 1 Problem/X + 1 Problem.vcxproj" Id="f5c8aeb6-e37d-424d-bd84-cb66dcaae432" />
+    <Project Path="不同数字/不同数字.vcxproj" Id="63515269-d140-463a-8591-e3b337f369f5" />
+    <Project Path="乘法表达式/乘法表达式.vcxproj" Id="d5014903-cd57-43fd-b1f7-f5830c8d4df1" />
+    <Project Path="偶数字符/偶数字符.vcxproj" Id="cb8a1884-f472-442b-a02d-411890a8a65d" />
+    <Project Path="安全格子数/安全格子数.vcxproj" Id="a22fa677-078c-4b97-a926-674d8231063a" />
+    <Project Path="找质数/找质数.vcxproj" Id="10f19529-0ebf-4d02-8f9d-e98ac6b8e76f" />
+    <Project Path="星座计算器/星座计算器.vcxproj" Id="ff3d31a3-1f59-4752-a030-9e07aa63651b" />
+    <Project Path="是栈还是队列/是栈还是队列.vcxproj" Id="fbb274cb-d0e0-45a0-a41e-6030681bfa8a" />
+    <Project Path="蜗蜗密码/蜗蜗密码.vcxproj" Id="134ad60a-526a-44ea-827b-2b1835fe8b1a" />
+  </Folder>
+  <Folder Name="/代码源/Y2/Y2课程附赠练习/">
+    <Project Path="乘方/乘方.vcxproj" Id="7ae6949b-bdd7-48db-b3eb-e153f17e53b2" />
+    <Project Path="亲子车！蜗蜗/亲子车！蜗蜗.vcxproj" Id="8cf3dcaf-dbdf-49c8-8b6d-0bd2dde76121" />
+    <Project Path="优秀的拆分/优秀的拆分.vcxproj" Id="1b7d3d1e-3384-4993-851e-795b65a3798c" />
+    <Project Path="公交换乘/公交换乘.vcxproj" Id="03718c6e-7630-4a2c-afce-a7af57f447f3" />
+    <Project Path="公路/公路.vcxproj" Id="0713185f-ecaa-4380-b726-4b8b8a66f9c0" />
+    <Project Path="分数线划定/分数线划定.vcxproj" Id="103244fd-ca90-4e4d-83ad-3b8a76393460" />
+    <Project Path="分糖果/分糖果.vcxproj" Id="2ec272f8-940e-41a2-bb78-38b5adb36b3d" />
+    <Project Path="回文日期/回文日期.vcxproj" Id="c134d34e-bead-48ee-9e3a-89179989c2d9" />
+    <Project Path="图书管理员/图书管理员.vcxproj" Id="0c83c966-855c-4ff1-a7f6-aee243141e8a" />
+    <Project Path="多项式输出/多项式输出.vcxproj" Id="b5e70dd5-12cd-4d53-9026-1f37e1345751" />
+    <Project Path="奇数多还是偶数多/奇数多还是偶数多.vcxproj" Id="646497a0-cbeb-486d-8870-7a112412a009" />
+    <Project Path="奖学金/奖学金.vcxproj" Id="d7020035-e25d-442b-a7e1-5e0c83717968" />
+    <Project Path="寻宝/寻宝.vcxproj" Id="6f9211d2-8dd6-4191-a17f-9146ad7d17c5" />
+    <Project Path="小苹果/小苹果.vcxproj" Id="49613cbd-d6eb-4a31-813d-4970ced9f3f4" />
+    <Project Path="成绩/成绩.vcxproj" Id="a30314c6-6498-494a-8f9b-8e2e40661324" />
+    <Project Path="扫雷游戏/扫雷游戏.vcxproj" Id="7ff80cb1-0fda-4fb3-a3ba-69b054b433be" />
+    <Project Path="数字反转/数字反转.vcxproj" Id="0e4c1a6f-275d-4a21-ac42-213220af59a5" />
+    <Project Path="数字游戏/数字游戏.vcxproj" Id="9361bccc-af64-4787-a4ef-91b90f84e4e6" />
+    <Project Path="明明的随机数/明明的随机数.vcxproj" Id="9e659626-e327-4c8b-8cbf-ccb3da2a511e" />
+    <Project Path="标题统计/标题统计.vcxproj" Id="28a9827a-95dd-4897-95b9-1400240e7aa4" />
+    <Project Path="比例简化/比例简化.vcxproj" Id="d02b2abe-6f5d-4c7a-98b1-481c2a13d14b" />
+    <Project Path="直播获奖/直播获奖.vcxproj" Id="ed4000ff-9e5a-468c-a98a-d5ae44cc8e99" />
+    <Project Path="统计单词数/统计单词数.vcxproj" Id="ccd6c368-8cc1-435b-949c-910fa84b02ef" />
+    <Project Path="蜗蜗上学/蜗蜗上学.vcxproj" Id="0ed58f75-84e5-4412-8b36-cc802a344a7c" />
+    <Project Path="蜗蜗仓库/蜗蜗仓库.vcxproj" Id="c52a8a9c-44db-42e2-9972-73393a744d06" />
+    <Project Path="蜗蜗储物先锋/蜗蜗储物先锋.vcxproj" Id="f3900e38-6158-48b3-9899-7225665eb122" />
+    <Project Path="蜗蜗删除串/蜗蜗删除串.vcxproj" Id="033bdae9-5ee4-4101-8b12-1a93a51ca6d4" />
+    <Project Path="蜗蜗商户5/蜗蜗商户5.vcxproj" Id="2794b7c8-8530-4ed1-975b-722f1a58d208" />
+    <Project Path="蜗蜗圆周率/蜗蜗圆周率.vcxproj" Id="5403f9bd-cb00-4a4e-9437-8836ff36ad94" />
+    <Project Path="蜗蜗安保/蜗蜗安保.vcxproj" Id="d8400c95-e700-47c3-8939-6293cf7cf43e" />
+    <Project Path="蜗蜗密码2/蜗蜗密码2.vcxproj" Id="90dce44e-9efb-414d-8941-fb2ad73af17b" />
+    <Project Path="蜗蜗平凡数/蜗蜗平凡数.vcxproj" Id="5dc7364b-b657-4e7b-acaa-7f7c1ad0a249" />
+    <Project Path="蜗蜗年/蜗蜗年.vcxproj" Id="672878d5-7f2c-4727-826c-c3745546da4e" />
+    <Project Path="蜗蜗打字/蜗蜗打字.vcxproj" Id="f598cd83-69b7-4fa7-948a-1ddb17251a26" />
+    <Project Path="蜗蜗拿书/蜗蜗拿书.vcxproj" Id="43ab49f4-3ffe-499b-b459-237a37329ecc" />
+    <Project Path="蜗蜗星象/蜗蜗星象.vcxproj" Id="925df6a4-f005-4166-9b93-9e06c15e4974" />
+    <Project Path="蜗蜗游乐园/蜗蜗游乐园.vcxproj" Id="d894837b-1cd0-44c5-9bee-c4bad17f3b6f" />
+    <Project Path="蜗蜗游乐园3/蜗蜗游乐园3.vcxproj" Id="50a88043-f4a8-4dc0-bb3b-a6217b9f3292" />
+    <Project Path="蜗蜗物流/蜗蜗物流.vcxproj" Id="a73b14f2-e864-43e4-9c7a-6652e4695c1a" />
+    <Project Path="蜗蜗统计成绩/蜗蜗统计成绩.vcxproj" Id="2632e879-d1fe-4a08-a892-1e780902b84e" />
+    <Project Path="解密/解密.vcxproj" Id="905fcb1c-bbb3-436a-97a7-89df1564b37e" />
+    <Project Path="计数问题/计数问题.vcxproj" Id="c43cc8e9-6b7f-490f-b323-8d5a479f73fa" />
+    <Project Path="质因数分解/质因数分解.vcxproj" Id="553f3bac-9bbd-4c6e-b9f7-51c8687270c0" />
+    <Project Path="龙虎斗/龙虎斗.vcxproj" Id="0f1e412c-5d70-4cc6-92e0-be985cac1aee" />
+  </Folder>
+  <Folder Name="/代码源/Y2/Y2阶段测试/">
+    <Project Path="n递减进制/n递减进制.vcxproj" Id="0781de54-d416-4ad9-98f2-d8c7c030db3d" />
+    <Project Path="三维扫雷/三维扫雷.vcxproj" Id="799332fe-cba8-4586-b7f9-52f4c31f0c8f" />
+    <Project Path="二分查找/二分查找.vcxproj" Id="1f16a203-d470-484a-8c45-8e4583ff6d35" />
+    <Project Path="数字重组/数字重组.vcxproj" Id="f1df5b33-e90d-4e85-bbff-c2f511004e3d" />
+    <Project Path="蜗蜗战棋/蜗蜗战棋.vcxproj" Id="b3a17b09-e00a-443b-acba-4383b4d1da8d" />
+  </Folder>
+  <Folder Name="/代码源/Y3/">
+    <Project Path="01序列/01序列.vcxproj" Id="6214e9a8-183e-48b5-9320-8ef479e304d3" />
+    <Project Path="01序列升级版/01序列升级版.vcxproj" Id="44863a14-f08b-4162-9987-48dc483bbd3b" />
+    <Project Path="01背包（easy）/01背包（easy）.vcxproj" Id="fcd2f9c2-dc73-4dce-84ea-b6b361d7554f" />
+    <Project Path="m序列/m序列.vcxproj" Id="f46a6a5d-34d7-49b8-9346-e6a2872dc27e" />
+    <Project Path="m序列升级版/m序列升级版.vcxproj" Id="d79ca3d3-5b6e-4a41-a334-866931d5c81b" />
+    <Project Path="Thue-Morse 序列/Thue-Morse 序列.vcxproj" Id="b2716870-1f20-464c-94f6-2c43595483a8" />
+    <Project Path="中序后序转先序/中序后序转先序.vcxproj" Id="feba8f73-015e-4ad8-963c-eec113938b96" />
+    <Project Path="中缀表达式转前缀表达式/中缀表达式转前缀表达式.vcxproj" Id="9a7f0d4b-ff41-4e3e-a3f5-f0009adaf137" />
+    <Project Path="中缀表达式转后缀表达式/中缀表达式转后缀表达式.vcxproj" Id="64916970-c250-48d0-b801-9311782e85d3" />
+    <Project Path="二叉树子树和2/二叉树子树和2.vcxproj" Id="f37f7619-a576-4362-88f5-d345c23300ce" />
+    <Project Path="二叉树的最近公共祖先/二叉树的最近公共祖先.vcxproj" Id="922d7e8e-5df2-4678-bc35-a258ef6ea476" />
+    <Project Path="二叉树的节点深度/二叉树的节点深度.vcxproj" Id="05fcb8ce-7762-44d9-8333-325ffd98be9d" />
+    <Project Path="先序中序转后序/先序中序转后序.vcxproj" Id="adb335bc-4265-4eb7-a771-861af58046b5" />
+    <Project Path="全排列/全排列.vcxproj" Id="b0f72fa6-a7b6-4963-9b0b-095d854be9de" />
+    <Project Path="全排列升级版/全排列升级版.vcxproj" Id="e94f669f-b3db-4762-9b79-b5c1966a7e92" />
+    <Project Path="八皇后问题/八皇后问题.vcxproj" Id="00d675a7-4828-42ad-b315-35053f5b7d3a" />
+    <Project Path="出栈序列/出栈序列.vcxproj" Id="834bb3e0-c3db-475f-abf2-4bf47224fc68" />
+    <Project Path="切数字/切数字.vcxproj" Id="6286d5e5-b88c-4392-a1df-77612f951a00" />
+    <Project Path="前缀表达式求值/前缀表达式求值.vcxproj" Id="016084cb-b66b-462f-b2ec-0b6911b86092" />
+    <Project Path="前缀表达式转后缀表达式/前缀表达式转后缀表达式.vcxproj" Id="cee02962-7de7-459c-89e4-0003367f4518" />
+    <Project Path="可重排列/可重排列.vcxproj" Id="a8374643-8450-4e31-bb7e-10c3c5bcaae1" />
+    <Project Path="后缀表达式求值/后缀表达式求值.vcxproj" Id="66d5b48b-084f-43cd-af37-e7aeac2cbb33" />
+    <Project Path="后缀表达式转前缀表达式/后缀表达式转前缀表达式.vcxproj" Id="f4e3d1bb-8513-477f-8573-eac4563ed437" />
+    <Project Path="数独/数独.vcxproj" Id="acc80f21-ab76-40eb-a7a4-4799fe1b89be" />
+    <Project Path="整数拆分/整数拆分.vcxproj" Id="527b5ebf-83cc-4922-9170-d01657f6ac0e" />
+    <Project Path="斐波那契字符串/斐波那契字符串.vcxproj" Id="6884c77f-3042-4909-b0ad-63523f4e23dc" />
+    <Project Path="最大公约数/最大公约数.vcxproj" Id="fe4318fd-8a1d-4609-9e43-bace70570be1" />
+    <Project Path="石子合并（easy）/石子合并（easy）.vcxproj" Id="c0fdd41a-1501-4a47-81dc-e64b7863535c" />
+    <Project Path="素数环/素数环.vcxproj" Id="caf6f35f-7760-443b-95d3-7bbdcbc70ffa" />
+    <Project Path="表达式求值/表达式求值.vcxproj" Id="55a4d2d5-33a8-432b-b9d5-a571ff1a6ba9" />
+    <Project Path="走楼梯（easy）/走楼梯（easy）.vcxproj" Id="5ac6fa01-260f-4d2f-99dc-e734d7428c31" />
+    <Project Path="选数/选数.vcxproj" Id="2ede5274-95f8-4000-8e70-03fc1fc62515" />
+    <Project Path="遍历一般二叉树/遍历一般二叉树.vcxproj" Id="03466137-5cba-489b-9b01-346cd68623fa" />
+    <Project Path="遍历完全二叉树/遍历完全二叉树.vcxproj" Id="b024410f-ec9c-4ac6-bffd-746a52874864" />
+    <Project Path="阶乘/阶乘.vcxproj" Id="e5dfdaf7-331a-43c4-ba60-1801be760481" />
+  </Folder>
+  <Folder Name="/代码源/周赛/" />
+  <Folder Name="/代码源/周赛/Round 72/">
+    <Project Path="协调/协调.vcxproj" Id="8d74d3ed-7585-49a2-a4dd-96b00c25fb61" />
+    <Project Path="暴力出奇迹/暴力出奇迹.vcxproj" Id="d1e35bda-68c7-41c3-a288-5444d72fa8fc" />
+    <Project Path="爱吃白饭的大肥鱼/爱吃白饭的大肥鱼.vcxproj" Id="a63dbe35-0f74-4f6c-a37c-1eba1af36390" />
+    <Project Path="过滤/过滤.vcxproj" Id="3182fcbf-2269-434e-93fc-5e228e8ed1f6" />
+    <Project Path="集群/集群.vcxproj" Id="3f9c2d90-d5bd-4c76-b38a-0c013af895cd" />
+  </Folder>
+  <Folder Name="/代码源/周赛/Round 74/">
+    <Project Path="字符队列整理/字符队列整理.vcxproj" Id="ee2b7c9f-1aa9-468c-9094-3a949d4a3b13" />
+    <Project Path="这一场的标题很长/这一场的标题很长.vcxproj" Id="378cf372-b873-492b-b322-8cfd67db60fc" />
+  </Folder>
+  <Folder Name="/代码源/周赛/Round 75/">
+    <Project Path="串移位/串移位.vcxproj" Id="d30a74bc-453c-4803-a8a6-d93b84e57a72" />
+    <Project Path="灯/灯.vcxproj" Id="d129da5a-d219-46a2-ba76-c6b29129feae" />
+  </Folder>
+  <Folder Name="/代码源/周赛/Round 80/">
+    <Project Path="删除球/删除球.vcxproj" Id="4457fa95-1a98-4b09-8ba0-84a2a2768528" />
+    <Project Path="发糖果/发糖果.vcxproj" Id="034d8c48-c669-4403-9aee-a8fa27132282" />
+    <Project Path="染色/染色.vcxproj" Id="6fb3f13c-4a7d-45c4-9d14-589a84c8be9b" />
+  </Folder>
+  <Folder Name="/代码源/题库/">
+    <Project Path="不超过k的数/不超过k的数.vcxproj" Id="aa449adb-0cfe-4a6f-a3eb-65d6681ecba6" />
+    <Project Path="与/与.vcxproj" Id="b079641e-873f-4444-8712-2105d1aed27b" />
+    <Project Path="两数和/两数和.vcxproj" Id="e5daeec2-1a4e-40b7-880d-8848998bb83c" />
+    <Project Path="二分答案3/二分答案3.vcxproj" Id="a6e17bb4-0f7a-41be-bd04-607d90ac902f" />
+    <Project Path="二分答案4/二分答案4.vcxproj" Id="10977441-ffdc-4388-a8e4-f16c1603ccae" />
+    <Project Path="体育节/体育节.vcxproj" Id="7f79a11f-9abc-4701-b68e-b6b5acb7c525" />
+    <Project Path="单调队列/单调队列.vcxproj" Id="dc5507cd-0e93-4529-8213-a0b49d84f420" />
+    <Project Path="序列维护/序列维护.vcxproj" Id="0cd5f4f3-71d9-46a4-beb6-71d80996fe64" />
+    <Project Path="找钱问题/找钱问题.vcxproj" Id="f702ac12-4fe4-4ef5-ad40-d7817e6e22fb" />
+    <Project Path="数字三角形/数字三角形.vcxproj" Id="9ea79371-4d3b-45a5-bc8a-391e684f5a6f" />
+    <Project Path="数的计算(Hard Ver)/数的计算(Hard Ver).vcxproj" Id="cc06261c-c3b2-4bf1-b255-50e5dc07bde5" />
+    <Project Path="整除光棍/整除光棍.vcxproj" Id="27202422-b114-4d9c-9c67-4400601fd30b" />
+    <Project Path="最大和上升子序列/最大和上升子序列.vcxproj" Id="bcf6429a-53c5-43d0-a4dc-d184c38bd7f3" />
+    <Project Path="最大异或和/最大异或和.vcxproj" Id="8f4ff57e-9d08-42e8-8707-dd3c9517e9e7" />
+    <Project Path="最长因子链/最长因子链.vcxproj" Id="8886f52a-89bb-4b1e-b5c2-ebd665e7f49d" />
+    <Project Path="杨辉三角/杨辉三角.vcxproj" Id="e1221f44-7fad-4733-8553-5c135968da2a" />
+    <Project Path="树/树.vcxproj" Id="4f20f05b-4b76-4dcb-8ea9-471a98bc0518" />
+    <Project Path="矩阵和转置/矩阵和转置.vcxproj" Id="de740272-aba0-4f60-98c5-e2181721f064" />
+    <Project Path="简单的异或问题/简单的异或问题.vcxproj" Id="53717672-7e74-43f7-a75b-39187448691f" />
+    <Project Path="算日子/算日子.vcxproj" Id="7b90419a-a3e9-4389-9dad-bae76a455f90" />
+    <Project Path="编辑距离/编辑距离.vcxproj" Id="205e8729-8340-40ee-afc5-5a948c924d36" />
+    <Project Path="翻转双重素数/翻转双重素数.vcxproj" Id="f7f45f15-2a2b-4b83-8565-c028096afbf9" />
+    <Project Path="蜗蜗侠打怪兽/蜗蜗侠打怪兽.vcxproj" Id="7473489e-4235-4ffb-a3ad-a04675d9cc42" />
+    <Project Path="蜗蜗的卡片/蜗蜗的卡片.vcxproj" Id="844d5ffc-8bfa-4114-afe3-7068fa648943" />
+    <Project Path="计算人数/计算人数.vcxproj" Id="8c400477-427b-4cbe-a7c8-39d75f10b4e9" />
+    <Project Path="走楼梯2/走楼梯2.vcxproj" Id="b1721da1-188d-4699-9986-f3d860b34863" />
+    <Project Path="路径计数/路径计数.vcxproj" Id="ee8d90c9-761a-4161-b97a-cbf73750ad96" />
+    <Project Path="进制转换/进制转换.vcxproj" Id="c845fe5f-32bd-41c5-9142-b87a64e10c4e" />
+    <Project Path="高利贷/高利贷.vcxproj" Id="47f8f071-4d88-4a4e-9a90-e7bc6ac7be07" />
+  </Folder>
+  <Project Path="BFS/BFS.vcxproj" Id="bef8174c-d39f-412e-9d5e-cc272f069ae0" />
+  <Project Path="IP/IP.vcxproj" Id="3265aa5a-52f0-43fa-bddf-40d529ac39ae" />
+  <Project Path="消息轰炸/消息轰炸.vcxproj" Id="b7399282-218b-4442-914b-03a4dc62dd21" />
+  <Project Path="高斯随机/高斯随机.vcxproj" Id="b4092aaf-8624-499f-92c2-573d89f754b7" />
+</Solution>

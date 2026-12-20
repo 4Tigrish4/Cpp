@@ -2,14 +2,14 @@
 using namespace std;
 const int dx[] = {-1,1,0,0},dy[] = {0,0,-1,1};
 int mapx,mapy;char map[111][111];
-bool vist[111][111],arrive = false;
+bool vist[111][111],arrived = false;
 
 
 struct Point
 {
 	int x,y;
 } S,E,q[10001],p[111][111],path[10001];
-void BFS()
+static void BFS()
 {
 	int head = 0,tail = 0;
 	q[tail++] = S;
@@ -19,7 +19,7 @@ void BFS()
 		Point nexts = q[head++];
 		if (nexts.x == E.x && nexts.y == E.y)
 		{
-			arrive = true;
+			arrived = true;
 			return;
 		}
 		for (int i = 0;i < 4;i++)
@@ -46,14 +46,14 @@ int main()
 		for (int j = 0;j < mapy;j++)
 		{
 			scanf_s(" %c",&map[i][j],sizeof(map[i][j]));
-			if (map[i][j] == 'S' || map[i][j] == 's')
+			if (map[i][j] == 'S')
 				S = {i,j};
-			if (map[i][j] == 'E' || map[i][j] == 'e')
+			if (map[i][j] == 'E')
 				E = {i,j};
 		}
 	}
 	BFS();
-	if (!arrive)
+	if (!arrived)
 	{
 		printf("未找到有效路径！");
 		return 0;

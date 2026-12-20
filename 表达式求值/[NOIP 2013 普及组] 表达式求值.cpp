@@ -16,7 +16,7 @@ int dfs(int l,int r)
 }
 int main()
 {
-	scanf_s("%s",s + 1);// scanf("%s",s + 1);
+	scanf_s("%s",s + 1,(unsigned)(sizeof(s) - 1));// scanf("%s",s + 1);
 	n = strlen(s + 1);
 	for (int i = 1;i <= n;i++)
 	{

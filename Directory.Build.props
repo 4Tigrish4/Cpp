@@ -1,16 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project>
-	<PropertyGroup>
-		<OutDir>$(ProjectDir)$(Configuration)\$(PlatformShortName)</OutDir>
-		<TargetName>$(ProjectName)</TargetName>
-		<IntermediateOutputPath>$(ProjectDir)obj\$(Configuration)\</IntermediateOutputPath>
-		<PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-		<AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
-		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
-	</PropertyGroup>
-	<ItemDefinitionGroup Condition="'$(Configuration)'=='Release'">
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+		<ClCompile>
+			<LanguageStandard>stdcpp23</LanguageStandard>
+			<CLanguageStandard>c17</CLanguageStandard>
+			<ConformanceMode>true</ConformanceMode>
+			<TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+			<ForceForScope>true</ForceForScope>
+			<RemoveUnreferencedCodeData>true</RemoveUnreferencedCodeData>
+			<PrecompiledHeader>NotUsing</PrecompiledHeader>
+			<Optimization>MaxSpeed</Optimization>
+			<WholeProgramOptimization>true</WholeProgramOptimization>
+			<StringPooling>true</StringPooling>
+			<FunctionLevelLinking>true</FunctionLevelLinking>
+			<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+			<SDLCheck>true</SDLCheck>
+			<WarningLevel>Level3</WarningLevel>
+			<DiagnosticsFormat>Column</DiagnosticsFormat>
+			<PreprocessorDefinitions>NDEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+		</ClCompile>
 		<Link>
-			<GenerateDebugInformation>false</GenerateDebugInformation>
+			<EnableCOMDATFolding>true</EnableCOMDATFolding>
+			<OptimizeReferences>true</OptimizeReferences>
 		</Link>
 	</ItemDefinitionGroup>
 </Project>

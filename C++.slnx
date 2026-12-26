@@ -173,6 +173,7 @@
     <Project Path="可重排列/可重排列.vcxproj" Id="a8374643-8450-4e31-bb7e-10c3c5bcaae1" />
     <Project Path="后缀表达式求值/后缀表达式求值.vcxproj" Id="66d5b48b-084f-43cd-af37-e7aeac2cbb33" />
     <Project Path="后缀表达式转前缀表达式/后缀表达式转前缀表达式.vcxproj" Id="f4e3d1bb-8513-477f-8573-eac4563ed437" />
+    <Project Path="哈夫曼树1/哈夫曼树1.vcxproj" Id="001f1fcb-6495-48c4-b2f1-d1b4f0a4084a" />
     <Project Path="数独/数独.vcxproj" Id="acc80f21-ab76-40eb-a7a4-4799fe1b89be" />
     <Project Path="整数拆分/整数拆分.vcxproj" Id="527b5ebf-83cc-4922-9170-d01657f6ac0e" />
     <Project Path="斐波那契字符串/斐波那契字符串.vcxproj" Id="6884c77f-3042-4909-b0ad-63523f4e23dc" />

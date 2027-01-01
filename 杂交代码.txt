@@ -1,0 +1,148 @@
+#include <algorithm>
+#include <iterator>
+#include <functional>
+#include <stdexcept>
+#include <iostream>
+using namespace std;
+template<typename T>
+auto cxx_compose = [](auto f,auto g){return [=](T x){return f(g(x));};};
+int main(){
+    auto fib=[&](auto&& self,int n)->long long{
+        return n<2?n:self(self,n-1)+self(self,n-2);
+    };
+    cout<<fib(fib,30);
+    return 0;
+}
+SELECT generate_series(1,5),pow(x,2) FROM generate_series(1,5) x;
+fun main(){
+    fun fib(n:Int):Long=if(n<2)n else fib(n-1)+fib(n-2);
+    println(fib(30))
+}
+my @a=map{$_*$_}1..10;
+say for @a;
+$n=30;
+$a=0;
+$b=1;
+while($n--){
+    ($a,$b)=($b,$a+$b)
+};
+print "$a\n";
+def fib(n):
+    a,b=0,1
+    for _ in range(n):
+        a,b=b,a+b
+    print(a)
+fib(30)
+<html>
+<body><script>let f=(n)=>n<2?n:f(n-1)+f(n-2);console.log(f(30))</script></body>
+</html>
+public class Fib{
+    static long f(int n){
+        return n<2?n:f(n-1)+f(n-2);
+    }
+    public static void main(String[]a){
+        System.out.println(f(30));
+    }
+}
+package main
+import "fmt"
+func f(n int)int{
+    if n<2{
+        return n
+    }
+    return f(n-1)+f(n-2)
+}
+func main(){
+    fmt.Println(f(30))
+}
+<?php
+function f($n){
+    return $n<2?$n:f($n-1)+f($n-2);
+}
+echo f(30);
+?>
+def f(n)
+    n<2 ? n : f(n-1)+f(n-2)
+end
+puts f(30)
+a=[i*i for i in range(1,11)]
+print(a)
+int f(int n){
+    return n<2?n:f(n-1)+f(n-2);
+}
+int main(){
+    printf("%d",f(30));
+    return 0;
+}
+function f(n)
+    if n<2 then return n else return f(n-1)+f(n-2)
+    end
+end
+print(f(30))
+program fib;
+function f(n:longint):longint;
+begin
+    if n<2 then f:=n else f:=f(n-1)+f(n-2);
+end;
+begin
+    writeln(f(30));
+end.
+let rec f n=if n<2 then n else f(n-1)+f(n-2) in print_int(f 30)
+f=@(n)n<2?n:f(n-1)+f(n-2);
+disp(f(30))
+function f(n:integer):longint;
+begin
+    if n<2 then f:=n else f:=f(n-1)+f(n-2);
+end;
+writeln(f(30));
+print((\n->if n<2 then n else f(n-1)+f(n-2))30)
+MOO moo mOo MoO
+PLEASE DO ,1 <- #1
+DO ,1 SUB #1 <- #2
+/* Whitespace: the following line contains only space, tab, newline */
+ 	
+Ook. Ook? Ook.
+>++++[<++++++>-]<.
+:f dup 2<if drop 0 else dup 1-f swap 2-f+ then;
+30 f .
+merge([],Y,Y).
+merge(X,[],X).
+merge([A|As],[B|Bs],[A|R]):-A=<B,merge(As,[B|Bs],R).
+msort([],[]).
+msort([H|T],S):-split(T,L,R),msort(L,Ls),msort(R,Rs),merge(Ls,Rs,S).
+APL←{⍵<2:⍵ ⋄ (∇ ⍵-1)+∇ ⍵-2}⍳10
+|stColl|
+stColl:=OrderedCollection new.
+1 to:10 do:[:i|stColl add:i*i].
+stColl inspect.
+with Ada.Text_IO;
+procedure F is
+    function F(N:Natural)return Natural is
+    begin
+        if N<2 then return N;
+        else return F(N-1)+F(N-2);
+        end if;
+    end F;
+begin
+    Put_Line(F(30)'Img);
+end;
+/dup {2 lt {0} {dup 1 sub f swap 2 sub f add} ifelse} def
+30 f print
+(defun f(n)(if(<n 2)n(+(f(-n 1))(f(-n 2)))))
+(print(f 30))
+(+ 1 2 3)
+[1 2 3 4 5] map {|x|x*x}
+fun f n=if n<2 then n else f(n-1)+f(n-2);
+print(f 30)
+fib=0:1:zipWith(+)fib(tail fib);
+print $ fib!!30
+(define(f n)(if(<n 2)n(+(f(-n 1))(f(-n 2))))(f 30))
+var f=n=>n<2?n:f(n-1)+f(n-2);
+console.log(f(30))
+BEGIN{for(i=0;i<10;i++)print i*i}
+bash -c 'f(){((n<2))&&echo $n||echo $(( $(f $((n-1))) + $(f $((n-2))) ));};n=30;f'
+define f(n){if(n<2)return n;return f(n-1)+f(n-2)};
+f(30)
+for(i=0;i<10;i++)print i*i
+@echo off
+set n=30

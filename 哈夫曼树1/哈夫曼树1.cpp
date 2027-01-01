@@ -3,7 +3,7 @@
 using namespace std;
 int main()
 {
-    int n,a[1001],b = 0;
+    int n,a[1001],ans = 0;
     cin >> n;
     for (int i = 0;i < n;i++)
         cin >> a[i];
@@ -11,8 +11,7 @@ int main()
     {
         sort(a,a + n);
         a[i + 1] += a[i];
-        a[i] = -1;
-        b += a[i + 1];
+        ans += a[i + 1];
     }
-    cout << b;
+    cout << ans;
 }

@@ -156,6 +156,7 @@
     <Project Path="m序列/m序列.vcxproj" Id="f46a6a5d-34d7-49b8-9346-e6a2872dc27e" />
     <Project Path="m序列升级版/m序列升级版.vcxproj" Id="d79ca3d3-5b6e-4a41-a334-866931d5c81b" />
     <Project Path="Thue-Morse 序列/Thue-Morse 序列.vcxproj" Id="b2716870-1f20-464c-94f6-2c43595483a8" />
+    <Project Path="Y3 从大到小排序/Y3 从大到小排序.vcxproj" Id="144b63ec-29fb-4f52-9728-05a37cb69c56" />
     <Project Path="中序后序转先序/中序后序转先序.vcxproj" Id="feba8f73-015e-4ad8-963c-eec113938b96" />
     <Project Path="中缀表达式转前缀表达式/中缀表达式转前缀表达式.vcxproj" Id="9a7f0d4b-ff41-4e3e-a3f5-f0009adaf137" />
     <Project Path="中缀表达式转后缀表达式/中缀表达式转后缀表达式.vcxproj" Id="64916970-c250-48d0-b801-9311782e85d3" />
